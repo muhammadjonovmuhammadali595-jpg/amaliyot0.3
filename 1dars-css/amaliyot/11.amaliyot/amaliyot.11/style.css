@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.supra-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+
+}
+
+.supra-list {
+    display: flex;
+}
+div{
+    font-size: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    margin-top: 130px;
+}
+.botton__item{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px 10px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.botton-list {
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.kalit-list {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: black;
+    color: aliceblue;
+    margin: 20px;
+}
+
+.nisan-list {
+    margin: 20px;
+}
+
+.h1 {
+    color: rgb(0, 0, 0);
+    padding: 21px;
+    border-radius: 20px;
+}
+
+/* .radius-list{
+    background-color: gray;
+    text-align: center;
+}
+
+.div-list {
+    text-align: center;
+}
+
+.kalit-list__item {
+    gap: 50px;
+}  */

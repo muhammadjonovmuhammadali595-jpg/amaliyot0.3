@@ -1,0 +1,33 @@
+/* ul li {
+    list-style: none;
+} */
+
+ul > li {
+    /* list-style: lower-roman; */
+    /* text-decoration: underline; */
+}
+
+/* .box + p {
+    color: orange;
+} */
+
+/* .box ~ p {
+    color: orange;
+    font-size: 24px;
+} */
+
+.title {
+    color: black;
+}
+
+#heading {
+    color: purple;
+}
+
+h1 {
+    color: red;
+}
+
+* {
+    color: blue;
+}

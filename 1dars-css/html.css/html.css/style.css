@@ -1,0 +1,106 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 51px 1px;
+}
+
+body {
+    background-color: rgba(249, 250, 255, 1);
+    font-family: 'Poppins', sans-serif; /* Google Fonts ulangan bo'lsa */
+}
+
+
+.nav__list {
+    display: flex;
+    gap: 50px;
+}
+
+.nav__list__item {
+    list-style: none;
+}
+
+.nav__list__item a {
+    text-decoration: none;
+    color: rgba(61, 61, 63, 1);
+    font-size: 14px;
+}
+
+.header__btn {
+    padding: 12px 24px;
+    background-color: rgb(253, 121, 78);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Projects Section */
+.projects {
+    margin-top: 120px;
+    padding: 0px 135px;
+}
+
+.project-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: rgba(61, 61, 63, 1);
+}
+
+.project-list {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.project-list__item {
+    list-style: none;
+    background-color: white;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.project-list__item--title {
+    margin-top: 20px;
+}
+
+.hero {
+        display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    padding: 10px 112px;
+    gap: 50px;
+    
+}
+
+.hero__container{
+    
+    display: flex;
+    max-width: 25%; 
+
+}
+.hero__image {
+    font-size: 10px;
+    display: flex;
+    justify-content: flex-end; 
+  margin-left: 50%;
+  margin-top: -250px;
+}
+
+
+
+.buttun-list{
+    margin-left: 130px;
+    display: flex;
+    margin-top: 30px;
+  
+}
